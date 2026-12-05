@@ -1,0 +1,19 @@
+[package]
+name = "cosmic-workspace-focus"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+ashpd = { version = "0.13", default-features = false, features = ["remote_desktop", "screencast", "tokio"] }
+cosmic-client-toolkit = "0.2"
+futures-util = { version = "0.3", default-features = false, features = ["async-await"] }
+reis = { version = "0.7", features = ["tokio"] }
+rustix = { version = "1", features = ["time"] }
+smithay-client-toolkit = { version = "0.20", default-features = false }
+tokio = { version = "1", features = ["macros", "rt"] }
+wayland-client = "0.31"
+ron = "0.12"
+serde = { version = "1", features = ["derive"] }
+tempfile = "3"
+xkbcommon = "0.8"
