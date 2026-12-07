@@ -2,6 +2,8 @@
 name = "cosmic-workspace-focus"
 version = "1.0.0"
 edition = "2024"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/KnorrFG/cosmic-i3-workspaces"
 
 [dependencies]
 anyhow = "1"

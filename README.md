@@ -1,4 +1,4 @@
-# cosmic-workspace-focus
+# cosmic-i3-workspaces
 
 **Disclaimer:** This project is vibe-coded and hasn’t been thoroughly reviewed.
 The workflow has been well tested in practice on COSMIC 1.12.
@@ -83,3 +83,7 @@ native monitor switch then restores the last-focused window.
 Only this input step starts Tokio. If permission is remembered, the portal
 token is stored in `$XDG_CONFIG_HOME/cosmic-workspace-focus/restore-token`
 (defaulting to `~/.config`). The helper exits after the switch.
+
+## License
+
+[GNU General Public License, version 3 or later](LICENSE).
